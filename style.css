@@ -1,0 +1,13 @@
+body{
+    background-color: rgb(251, 247, 240);
+    margin: 0;
+    padding: 0;
+}
+#top_bar{
+    background-color: #4C9DEE;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
